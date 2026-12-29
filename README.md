@@ -39,3 +39,11 @@ python build.py example.json 課表.html
 
 - 網頁會包含學生姓名，請勿放在公開可被搜尋的網址；分享範例請用匿名資料。
 - 「目前這一節」依 `period_times` 判斷，請改成貴校的鐘聲時間。
+
+## 授權
+
+僅供教學使用。老師可以免費用來備課、上課，也可以依教學需要調整。
+
+其他情形（例如參加比賽、公開改作、商業使用），請先來信取得同意：spedmix2025@gmail.com
+
+詳見 [LICENSE](LICENSE) 與[使用條款](https://spedmix.com/terms)。
